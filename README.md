@@ -1,3 +1,3 @@
 # ams.const
-Artist Management System 
-AUTHOR- Sambidhan
+<b>Artist Management System 
+AUTHOR- Sambidhan Ghimire</b>
